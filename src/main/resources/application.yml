@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: laba_11
+
+  datasource:
+    url: jdbc:postgresql://db:5432/lab_11
+    username: user
+    password: useruser
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  flyway:
+    locations: classpath:db/migrations
+logging:
+  level:
+    org.springframework.web: DEBUG
